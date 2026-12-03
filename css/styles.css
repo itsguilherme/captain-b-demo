@@ -152,6 +152,12 @@ p { margin: 0; text-wrap: pretty; }
 .form .btn[aria-busy="true"] { opacity: 0.75; pointer-events: none; }
 .form__fine { font-size: 0.8125rem; color: var(--slate); text-align: center; }
 @media (max-width: 480px) { .form__two { grid-template-columns: 1fr; } }
+/* Side-by-side fields: label, box and error share rows, so the boxes line up even when one label wraps. */
+@media (min-width: 481px) { @supports (grid-template-rows: subgrid) {
+  .form__two { grid-template-rows: auto auto auto; row-gap: 0; }
+  .form__two .field { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
+  .form__two .field label { align-self: end; }
+} }
 
 /* ---------- section scaffolding ---------- */
 .section { padding: var(--section) 0; }
