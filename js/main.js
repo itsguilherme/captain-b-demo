@@ -105,6 +105,10 @@
       var f = e.target.closest("[data-field]");
       if (f && f.dataset.invalid === "true") clearErr(f);
     });
+    form.addEventListener("change", function (e) {
+      var f = e.target.closest("[data-field]");
+      if (f && f.dataset.invalid === "true") clearErr(f);
+    });
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var ok = true, first = null;
@@ -118,9 +122,10 @@
       check("name", (data.get("name") || "").trim().length >= 2);
       var d = phoneDigits(data.get("phone"));
       check("phone", d.length === 10 || (d.length === 11 && d[0] === "1"));
-      check("zip", /^\d{5}$/.test((data.get("zip") || "").trim()));
+      check("timeline", !!data.get("timeline"));
+      check("budget", !!data.get("budget"));
       var em = (data.get("email") || "").trim();
-      check("email", !em || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em));
+      check("email", /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em));
       if (!ok) {
         var target = first.querySelector("input, select, textarea");
         if (target) target.focus();

@@ -18,7 +18,7 @@
 <link rel="preload" href="../../../assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="../../../assets/img/balcony-enclosure-1600.webp" imagesrcset="../../../assets/img/balcony-enclosure-640.webp 640w, ../../../assets/img/balcony-enclosure-1024.webp 1024w, ../../../assets/img/balcony-enclosure-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
-<link rel="stylesheet" href="../../../css/styles.css?v=11">
+<link rel="stylesheet" href="../../../css/styles.css?v=12">
 
 </head>
 <body>
@@ -57,21 +57,16 @@
           <p class="err">Elija el tipo de proyecto que mejor se ajuste.</p>
         </div>
         <div class="form__two">
+          <div class="field" data-field="timeline"><label for="f-when">¿Qué tan pronto quiere empezar?</label>
+            <select id="f-when" name="timeline" required><option value="">Elija una opción</option><option>Lo antes posible</option><option>En 1 a 3 meses</option><option>En 3 a 6 meses</option><option>Solo estoy planeando</option></select><p class="err">Elija cuándo quiere empezar.</p></div>
+          <div class="field" data-field="budget"><label for="f-budget">¿Cuál es su presupuesto?</label>
+            <select id="f-budget" name="budget" required><option value="">Elija una opción</option><option>Menos de $10,000</option><option>$10,000 a $25,000</option><option>$25,000 a $50,000</option><option>$50,000 o más</option><option>Todavía no sé</option></select><p class="err">Elija el rango que mejor se ajuste.</p></div>
+        </div>
+        <div class="form__two">
           <div class="field" data-field="name"><label for="f-name">Su nombre</label><input id="f-name" name="name" type="text" autocomplete="name" required><p class="err">Escriba su nombre.</p></div>
           <div class="field" data-field="phone"><label for="f-phone">Teléfono</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required><p class="err">Escriba un teléfono de 10 dígitos.</p></div>
         </div>
-        <div class="form__two">
-          <div class="field" data-field="zip"><label for="f-zip">Código postal (ZIP) del proyecto</label><input id="f-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" required><p class="err">Escriba un código postal de 5 dígitos.</p></div>
-          <div class="field" data-field="timeline"><label for="f-when">Cuándo quiere empezar <span class="opt">(opcional)</span></label>
-            <select id="f-when" name="timeline"><option value="">Elija una opción</option><option>Lo antes posible</option><option>En 1 a 3 meses</option><option>En 3 a 6 meses</option><option>Solo estoy planeando</option></select></div>
-        </div>
-        <details class="more-fields">
-          <summary>Agregar correo o detalles del proyecto (opcional)</summary>
-          <div class="more-fields__inner">
-            <div class="field" data-field="email"><label for="f-email">Correo electrónico <span class="opt">(opcional)</span></label><input id="f-email" name="email" type="email" autocomplete="email"><p class="err">Revise el correo o déjelo en blanco.</p></div>
-            <div class="field" data-field="details"><label for="f-details">Detalles del proyecto <span class="opt">(opcional)</span></label><textarea id="f-details" name="details" rows="3"></textarea></div>
-          </div>
-        </details>
+        <div class="field" data-field="email"><label for="f-email">Correo electrónico</label><input id="f-email" name="email" type="email" autocomplete="email" required><p class="err">Escriba un correo válido.</p></div>
         <input type="hidden" name="page" value="lp-lanais-es">
         <input type="hidden" name="language" value="es">
         <button class="btn btn--brass" type="submit" data-sending="Enviando su solicitud">Quiero mi presupuesto gratis</button>
@@ -185,7 +180,7 @@
     </div>
     <div class="faq__list reveal" style="--i:1">
         <details><summary>¿Cada lanai es a la medida?</summary><p>Sí. Cada proyecto se planea para su espacio, su casa y lo que usted quiere.</p></details>
-        <details><summary>¿Trabajan en mi zona?</summary><p>Captain B sirve a Orlando y las áreas cercanas de la Florida Central. Escriba su código postal en el formulario y el equipo le confirma su zona.</p></details>
+        <details><summary>¿Trabajan en mi zona?</summary><p>Captain B sirve a Orlando y las áreas cercanas de la Florida Central. Cuando el equipo se comunique con usted, dígale dónde está su proyecto y le confirmará su zona.</p></details>
         <details><summary>¿Se puede combinar con otros servicios?</summary><p>Sí. Cerramientos, pavers, césped, lanais, pérgolas, cocinas exteriores y fuentes se pueden planear juntos en un solo proyecto.</p></details>
         <details><summary>¿Hacen proyectos comerciales?</summary><p>Sí. Captain B trabaja en proyectos residenciales y comerciales.</p></details>
         <details><summary>¿Cómo funcionan los pagos?</summary><p>Puede empezar con 30% de pago inicial. El resto se puede pagar en hasta 4 cuotas, sin tarjeta de crédito.</p></details>
@@ -218,6 +213,6 @@
   <a class="btn btn--brass" href="#estimate">Presupuesto gratis</a>
 </div>
 
-<script src="../../../js/main.js?v=11" defer></script>
+<script src="../../../js/main.js?v=12" defer></script>
 </body>
 </html>

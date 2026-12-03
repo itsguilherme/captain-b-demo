@@ -23,7 +23,7 @@
 <link rel="preload" href="../assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="../assets/img/lake-enclosure-1600.webp" imagesrcset="../assets/img/lake-enclosure-640.webp 640w, ../assets/img/lake-enclosure-1024.webp 1024w, ../assets/img/lake-enclosure-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
-<link rel="stylesheet" href="../css/styles.css?v=11">
+<link rel="stylesheet" href="../css/styles.css?v=12">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -68,7 +68,7 @@
       "name": "Do you serve my area?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Captain B serves Orlando and the surrounding areas of Central Florida. Add your ZIP code to the form and the team will confirm your area."
+        "text": "Captain B serves Orlando and the surrounding areas of Central Florida. Tell the team where your project is when they contact you, and they will confirm your area."
       }
     },
     {
@@ -200,21 +200,16 @@
           <p class="err">Choose the project type that fits best.</p>
         </div>
         <div class="form__two">
+          <div class="field" data-field="timeline"><label for="f-when">How soon do you want to start?</label>
+            <select id="f-when" name="timeline" required><option value="">Choose one</option><option>As soon as possible</option><option>Within 1 to 3 months</option><option>In 3 to 6 months</option><option>Just planning for now</option></select><p class="err">Choose when you want to start.</p></div>
+          <div class="field" data-field="budget"><label for="f-budget">What is your budget?</label>
+            <select id="f-budget" name="budget" required><option value="">Choose one</option><option>Under $10,000</option><option>$10,000 to $25,000</option><option>$25,000 to $50,000</option><option>$50,000 or more</option><option>Not sure yet</option></select><p class="err">Choose the range that fits best.</p></div>
+        </div>
+        <div class="form__two">
           <div class="field" data-field="name"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required><p class="err">Enter your name.</p></div>
           <div class="field" data-field="phone"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required><p class="err">Enter a 10-digit phone number.</p></div>
         </div>
-        <div class="form__two">
-          <div class="field" data-field="zip"><label for="f-zip">Project ZIP code</label><input id="f-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" required><p class="err">Enter a 5-digit ZIP code.</p></div>
-          <div class="field" data-field="timeline"><label for="f-when">When to start <span class="opt">(optional)</span></label>
-            <select id="f-when" name="timeline"><option value="">Choose one</option><option>As soon as possible</option><option>Within 1 to 3 months</option><option>In 3 to 6 months</option><option>Just planning for now</option></select></div>
-        </div>
-        <details class="more-fields">
-          <summary>Add email or project details (optional)</summary>
-          <div class="more-fields__inner">
-            <div class="field" data-field="email"><label for="f-email">Email <span class="opt">(optional)</span></label><input id="f-email" name="email" type="email" autocomplete="email"><p class="err">Check the email address, or leave it blank.</p></div>
-            <div class="field" data-field="details"><label for="f-details">Project details <span class="opt">(optional)</span></label><textarea id="f-details" name="details" rows="3"></textarea></div>
-          </div>
-        </details>
+        <div class="field" data-field="email"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required><p class="err">Enter a valid email address.</p></div>
         <input type="hidden" name="page" value="pool-enclosures-en">
         <input type="hidden" name="language" value="en">
         <button class="btn btn--brass" type="submit" data-sending="Sending your request">Get my free estimate</button>
@@ -331,7 +326,7 @@
     </div>
     <div class="faq__list reveal" style="--i:1">
         <details><summary>Is every enclosure custom?</summary><p>Yes. Each project is planned around your space, your home and what you want from it.</p></details>
-        <details><summary>Do you serve my area?</summary><p>Captain B serves Orlando and the surrounding areas of Central Florida. Add your ZIP code to the form and the team will confirm your area.</p></details>
+        <details><summary>Do you serve my area?</summary><p>Captain B serves Orlando and the surrounding areas of Central Florida. Tell the team where your project is when they contact you, and they will confirm your area.</p></details>
         <details><summary>Can this be combined with other services?</summary><p>Yes. Enclosures, pavers, turf, lanais, pergolas, outdoor kitchens and water features can be planned together as one project.</p></details>
         <details><summary>Do you handle commercial projects?</summary><p>Yes. Captain B works on residential and commercial outdoor projects.</p></details>
         <details><summary>How do payments work?</summary><p>You can start with 30% down. The remaining balance can be paid in up to 4 installments, with no credit card required.</p></details>
@@ -380,6 +375,6 @@
   <a class="btn btn--brass" href="#estimate">Free estimate</a>
 </div>
 
-<script src="../js/main.js?v=11" defer></script>
+<script src="../js/main.js?v=12" defer></script>
 </body>
 </html>
